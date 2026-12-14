@@ -1,5 +1,7 @@
 # BL & GL Series Pilot Sentiment Analysis
 
+![Power BI Dashboard](images/dashboard_preview.png)
+
 ## About This Project
 A sentiment analysis project that analyzes Thai audience comments on YouTube. The workflow extracts comments into a MySQL database, classifies sentiment (`Positive` / `Neutral` / `Negative`) using Thai NLP and Machine Learning, and visualizes the insights in an interactive Power BI dashboard.
 
